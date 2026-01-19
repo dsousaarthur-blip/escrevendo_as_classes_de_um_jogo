@@ -1,0 +1,10 @@
+services:
+  app:
+    image: node:22.14.0
+    container_name: app
+    working_dir: /app
+    volumes:
+      - .:/app 
+    ports:
+      - 80:80
+    tty: true 
